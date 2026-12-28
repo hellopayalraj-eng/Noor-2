@@ -1,0 +1,14 @@
+name = "noor-worker"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "noor-db"
+database_id = "49f94d61-3665-4bca-85a3-bfce76243033"
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://aapki-site.pages.dev"
